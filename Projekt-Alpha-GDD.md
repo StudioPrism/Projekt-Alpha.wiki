@@ -1,5 +1,3 @@
-## \[Projekt Alpha\]
-
 ## Table of contents
 
 1. [Introduction](#1.-introduction)  
@@ -61,7 +59,6 @@
       1. [Tutorial level](#8.3.1.-tutorial-levels)  
       2. [Main levels](#8.3.2.-main-levels)  
       3. [Optional levels](#8.3.3.-optional-levels)
-
 ## 
 
 ## 1\. Introduction {#1.-introduction}
